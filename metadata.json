@@ -1,0 +1,6 @@
+{
+  "name": "Itinerary Drop",
+  "description": "Collaborative trip planning, PDF export, hotel booking, group chat, weather forecasts, map pins, currency converter, and social itinerary sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

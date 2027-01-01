@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itinerary Drop: plan a trip with friends</title>
+<meta name="description" content="An Android app for planning trips: day-by-day schedules, group polls, budgets in any currency and PDF export.">
+<meta property="og:title" content="Itinerary Drop: plan a trip with friends">
+<meta property="og:description" content="An Android app for planning trips: day-by-day schedules, group polls, budgets in any currency and PDF export.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFBA49">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<style>*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{line-height:1.55;font-size:1.0625rem}img,svg{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.wrap{width:min(70rem,100% - 2.5rem);margin-inline:auto}h1,h2,h3{line-height:1.08;text-wrap:balance}p{max-width:62ch}.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.25rem}.brand{display:flex;align-items:center;gap:.65rem;font-weight:700;text-decoration:none}.brand svg,.brand img{width:2.5rem;height:2.5rem;border-radius:.6rem}.top nav{display:flex;gap:1.25rem}.actions{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin-top:2rem}footer{padding-block:2rem}footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media(max-width:30rem){.top nav a:first-child{display:none}}
+:root{--gold:#FFBA49;--ink:#1F0E3D;--paper:#fff;--violet:#7B2CBF;--tint:#F6F4FA;--focus:#7B2CBF}body{font-family:"Bricolage Grotesque",sans-serif;background:var(--gold);color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:3.5rem;align-items:center;padding-block:3rem 5rem}h1{font-size:clamp(2.9rem,7vw,5.6rem);font-weight:800;letter-spacing:-.045em;line-height:.94}.hero p{margin-top:1.5rem;font-size:1.2rem;max-width:36ch}
+.btn{background:var(--ink);color:#fff;padding:.9rem 1.5rem;border-radius:.5rem;text-decoration:none;font-weight:600}.btn:hover{background:var(--violet)}
+.tag{background:var(--paper);border-radius:2.2rem 2.2rem .6rem .6rem;padding:3.4rem 1.6rem 1.5rem;position:relative}.tag:before{content:"";position:absolute;top:1.1rem;left:50%;width:1.5rem;height:1.5rem;margin-left:-.75rem;border-radius:50%;background:var(--gold)}
+.tag h2{font-size:1.45rem}.tag fieldset{border:0;padding:0;margin-top:1rem}.stop{display:grid;grid-template-columns:auto 3.2rem 1fr auto;gap:.75rem;align-items:center;padding:.75rem 0;border-top:1px solid #E6DFF2;cursor:pointer}.stop input{width:1.2rem;height:1.2rem;accent-color:var(--violet)}.stop:has(input:not(:checked)) span{opacity:.6;text-decoration:line-through}.stop span:last-child,.total{font-variant-numeric:tabular-nums}.total{display:flex;justify-content:space-between;border-top:3px solid var(--ink);padding-top:.9rem;font-weight:800;font-size:1.3rem}.note{font-size:.95rem;margin-top:.6rem}
+.inside{background:var(--ink);color:#fff;padding-block:5rem}.inside h2{font-size:clamp(2rem,4vw,3.2rem);font-weight:800;letter-spacing:-.03em;max-width:16ch}.trip{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:3rem}.trip h3{color:var(--gold);font-size:1.5rem;margin-bottom:1rem}.trip ul{padding:0;list-style:none}.trip li{padding-block:.7rem;border-top:1px solid #ffffff38}
+.status{background:var(--tint);padding-block:4rem}.status h2{font-size:2rem}.status p{margin-top:1rem}
+@media(max-width:52rem){.hero,.trip{grid-template-columns:1fr}.hero{padding-top:1.5rem;gap:2.5rem}}</style>
+</head>
+<body>
+<header class="wrap top"><a class="brand" href="#main"><img src="icon.svg" alt="">Itinerary Drop</a><nav><a href="#inside">What's inside</a><a href="https://github.com/krhrishabh14/ITINERARY-DROP">Code on GitHub</a></nav></header>
+<main id="main"><section class="wrap hero"><div><h1>Everyone's plans, in one bag</h1><p>Itinerary Drop is an Android app for planning a trip as a group: the schedule, the votes and the money.</p><div class="actions"><a class="btn " href="mailto:hrishabh@quadengineers.online?subject=Early%20access%3A%20Itinerary%20Drop">Ask for early access</a></div></div>
+<div class="tag"><h2>Lisbon, day 2</h2><fieldset><legend class="note">Example plan. Untick a stop to see the budget change.</legend>
+<label class="stop"><input type="checkbox" checked data-c="12"><span>09:00</span><span>Tram 28 and the castle</span><span>€12</span></label>
+<label class="stop"><input type="checkbox" checked data-c="24"><span>12:30</span><span>Lunch at the market</span><span>€24</span></label>
+<label class="stop"><input type="checkbox" checked data-c="18"><span>15:00</span><span>Tile museum</span><span>€18</span></label>
+<label class="stop"><input type="checkbox" checked data-c="46"><span>20:00</span><span>Fado dinner</span><span>€46</span></label></fieldset>
+<div class="total" role="status"><span>Per person</span><span id="sum">€100</span></div></div></section>
+<section class="inside" id="inside"><div class="wrap"><h2>What you can do in the app</h2><div class="trip">
+<div><h3>Before you go</h3><ul><li>Build a schedule day by day</li><li>Browse and copy other travellers' itineraries</li><li>Compare hotels and nightly prices</li><li>Put group choices to a poll</li></ul></div>
+<div><h3>On the trip</h3><ul><li>See landmarks as pins on a map</li><li>Check the weather at your destination</li><li>Convert between currencies</li><li>Log what each person spends</li></ul></div>
+<div><h3>To keep</h3><ul><li>Export the whole plan as a PDF</li><li>Collect photos in a trip gallery</li><li>Share your itinerary for others to copy</li></ul></div></div></div></section>
+<section class="status"><div class="wrap"><h2>Still being built</h2><p>Itinerary Drop isn't on Google Play yet. Trips are saved on your own phone for now, and hotel booking is a preview. Write to us to try an early version.</p></div></section></main>
+<footer><div class="wrap"><span>Itinerary Drop is part of <a href="https://quadengineers.online">Quad Engineers</a>, Prayagraj</span><a href="mailto:hrishabh@quadengineers.online">hrishabh@quadengineers.online</a></div></footer>
+<script>const b=[...document.querySelectorAll('.stop input')];b.forEach(i=>i.addEventListener('change',()=>{document.getElementById('sum').textContent='€'+b.reduce((t,x)=>t+(x.checked?+x.dataset.c:0),0)}));</script>
+</body>
+</html>

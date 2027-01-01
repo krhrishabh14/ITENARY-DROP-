@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Itinerary Drop mark, white -->
+    <group
+        android:scaleX="0.41284"
+        android:scaleY="0.41284"
+        android:translateX="8.619"
+        android:translateY="5.067">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M28 24H108C154.39 24 192 61.61 192 108C192 151.88 158.35 187.9 115.45 191.67Q119.35 181.39 127.09 164.9C150.87 156.93 168 134.46 168 108C168 74.86 141.14 48 108 48H52V168H86.36Q93.14 182.63 96.67 192H28Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M106 196C96 164 72 132 72 98C72 79.22 87.22 64 106 64C124.78 64 140 79.22 140 98C140 132 116 164 106 196ZM119 98C119 90.82 113.18 85 106 85C98.82 85 93 90.82 93 98C93 105.18 98.82 111 106 111C113.18 111 119 105.18 119 98Z" />
+    </group>
+</vector>

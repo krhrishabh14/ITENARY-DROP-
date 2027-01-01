@@ -6,9 +6,19 @@
 
 An Android app for planning a trip as a group: the schedule, the votes and the money.
 
-**[Website](https://itinerary-drop.vercel.app)** · [Features](#features) · [Build it](#build-it) · [Ask for early access](mailto:hrishabh@quadengineers.online)
+**[Website](https://itinerary-drop.vercel.app)** · [Download](#download-for-android) · [Features](#features) · [Build it](#build-it) · [Contact](mailto:hrishabh@quadengineers.online)
 
 </div>
+
+## Download for Android
+
+**[Download itinerary-drop.apk](https://github.com/krhrishabh14/ITINERARY-DROP/releases/latest/download/itinerary-drop.apk)** (Android 7.0 or newer)
+
+1. Open the link on your phone and download the file.
+2. Tap the downloaded file. If Android asks, allow your browser to install apps.
+3. Tap **Install**, then open **Itinerary Drop**.
+
+This is a debug build for testing. Each build is signed with a new key, so to update you must uninstall the old app first, which also deletes the data saved in it.
 
 ## Features
 
